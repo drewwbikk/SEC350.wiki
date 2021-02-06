@@ -16,7 +16,7 @@ Admin Password: Same as other user logins (for my memory)
 
 ## VyOS
 
-Enable SSH: `set service ssh listen-address <ip address>
+Enable SSH: `set service ssh listen-address <ip address>`
 
 Set a password for a user: `set system login user [username] authentication plaintext-password [password]`
 

@@ -2,6 +2,6 @@
 
 ***
 
-[[Routing & DMZ]]
+[[Routing and DMZ]]
 
 [[Logging]]
